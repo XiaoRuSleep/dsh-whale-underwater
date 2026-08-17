@@ -17,7 +17,7 @@
 ### 方式一：直接放到 bundles 目录
 
 ```bash
-git clone <你的仓库地址> ~/.dsh/bundles/whale-underwater
+git clone https://github.com/XiaoRuSleep/dsh-whale-underwater.git ~/.dsh/bundles/whale-underwater
 ```
 
 或把本目录整体复制到：
@@ -31,7 +31,7 @@ C:\Users\Administrator\.dsh\bundles\whale-underwater
 ### 方式二：通过 dsh bundle 命令安装（如果支持）
 
 ```bash
-dsh bundle add <你的仓库地址>
+dsh bundle add https://github.com/XiaoRuSleep/dsh-whale-underwater.git
 ```
 
 安装后同样需要重启 dsh 进程。
