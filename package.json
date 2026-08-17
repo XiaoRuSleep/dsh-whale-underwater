@@ -1,0 +1,24 @@
+{
+  "name": "dsh-whale-underwater",
+  "description": "海底景观插件：在输入框左下角绘制像素海底世界，包含鲸鱼、海草、珊瑚、鱼群、水母、螃蟹、海星等动画。",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["index.js", "lib/client.js", "cordis.patch.yml", "README.md", "LICENSE"],
+  "peerDependencies": {
+    "react": "^18.2.0"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "inject": ["@deepseek-ai/dsh-client-runtime"],
+      "platform": "web"
+    }
+  },
+  "license": "MIT"
+}
